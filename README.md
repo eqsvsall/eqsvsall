@@ -1,80 +1,63 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,35:1e1b4b,70:6d28d9,100:a78bfa&height=240&section=header&text=VSALL&fontSize=82&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=BUILDING%20DIGITAL%20EXPERIENCES&descAlignY=60&descSize=15" width="100%" alt="VSALL animated purple banner" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,100:0d0d0d&height=120&section=header&text=EQSVSALL&fontSize=46&fontColor=ff7a1a&fontAlign=50&fontAlignY=55&desc=FULLSTACK%20WEB%20%26%20ANDROID%20DEVELOPER&descAlignY=85&descSize=14&descColor=f3ebdd" width="100%" alt="eqsvsall banner" />
 
-<a href="https://github.com/eqsvsall"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2600&pause=900&color=C4B5FD&center=true&vCenter=true&width=520&height=48&lines=Hello%2C+I%27m+VSALL;Fullstack+Web+%26+Android+Developer;Design.+Build.+Iterate." alt="Animated VSALL introduction" /></a>
+<a href="https://github.com/eqsvsall"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=24&duration=2600&pause=900&color=FF7A1A&center=true&vCenter=true&width=560&height=45&lines=halo%2C+saya+vsall;bikin+web+%26+aplikasi+android;design.+build.+ship." alt="typing intro" /></a>
 
-Developer from Indonesia building useful, thoughtful web and Android experiences.
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://vsallzportfolio.my.id)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/eqsvsall)
-[![TikTok](https://img.shields.io/badge/TIKTOK-111827?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@cryvfbornn)
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eqsvsall)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-f3ebdd?style=for-the-badge&logo=vercel&logoColor=111111)](https://vsallzportfolio.my.id)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-111111?style=for-the-badge&logo=instagram&logoColor=ff7a1a)](https://instagram.com/eqsvsall)
+[![TikTok](https://img.shields.io/badge/TIKTOK-111111?style=for-the-badge&logo=tiktok&logoColor=ff7a1a)](https://www.tiktok.com/@cryvfbornn)
 
 </div>
 
----
+<br>
 
-## About Me
+<table width="100%">
+<tr>
+<td width="55%" valign="top">
+
+### tentang
 
 ```text
-Based in Indonesia
-Focused on web, Android, and exploring new technologies
-Interested in thoughtful interfaces, liquid glass, and natural motion
-Sometimes coding on mobile with Acode and Termux
+> based in indonesia
+> fokus web & android
+> suka UI yang rapi dan motion yang halus
+> sering ngoding dari hp pakai termux
 ```
 
-## Technologies
+### stack
+
+<img src="https://skillicons.dev/icons?i=java,js,ts,py,cpp,rust,go,php,swift,dart&theme=dark" />
+<br><br>
+<img src="https://skillicons.dev/icons?i=flutter,laravel,nextjs,react,tailwind,androidstudio&theme=dark" />
+<br><br>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase,firebase,vercel&theme=dark" />
+
+</td>
+<td width="45%" valign="top">
+
+<img src="https://github-readme-stats.vercel.app/api?username=eqsvsall&show_icons=true&theme=dark&bg_color=0d0d0d&title_color=ff7a1a&icon_color=ff7a1a&text_color=f3ebdd&border_color=ff7a1a&border_radius=14&hide_border=false" width="100%" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=eqsvsall&theme=dark&background=0d0d0d&ring=ff7a1a&fire=ff7a1a&currStreakLabel=ff7a1a&border=ff7a1a&border_radius=14" width="100%" />
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-**Languages**  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-111827?style=for-the-badge&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-**Frameworks & Platforms**  
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-111827?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-**Databases & Tools**  
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=111827)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=eqsvsall&bg_color=0d0d0d&color=f3ebdd&line=ff7a1a&point=ffffff&area=true&hide_border=true&border_radius=14" width="100%" alt="contribution graph" />
 
 </div>
 
-## GitHub Activity
-
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=eqsvsall&bg_color=0d1117&color=c4b5fd&line=8b5cf6&point=ffffff&area=true&hide_border=true&custom_title=VSALL%27s%20Contribution%20Graph" width="100%" alt="VSALL GitHub activity and contribution graph" />
+### kontak
 
-<img src="https://ghchart.rshah.org/8b5cf6/eqsvsall" width="92%" alt="VSALL GitHub contribution calendar" />
+ada ide kolaborasi atau mau nyapa aja? mampir ke [instagram](https://instagram.com/eqsvsall) atau [portfolio](https://vsallzportfolio.my.id)
 
-</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,100:0d0d0d&height=80&section=footer" width="100%" />
 
-## Get in Touch
-
-For collaborations or just to say hello, find me on [Instagram](https://instagram.com/eqsvsall) or visit my [portfolio](https://vsallzportfolio.my.id).
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:312e81,100:09090b&height=130&section=footer&animation=twinkling" width="100%" alt="Animated purple footer" />
-
-**VSALL** | Keep building cool things
+**eqsvsall** · keep building
 
 </div>
