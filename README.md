@@ -49,7 +49,7 @@ sering ngoding langsung dari hp pakai termux, tanpa laptop
 <tr>
 <td valign="top" width="50%">
 
-**database & cloud**
+**database**
 
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase,firebase,vercel&theme=dark" />
 
