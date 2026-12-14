@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:1a1a1a,100:0d0d0d&height=200&section=header&text=EQSVSALL&fontSize=52&fontColor=ff7a1a&fontAlignY=38&desc=FULLSTACK%20WEB%20%26%20ANDROID%20DEVELOPER&descAlignY=58&descSize=16&descColor=f3ebdd&animation=fadeIn" width="100%" alt="eqsvsall banner" />
+<img src="https://raw.githubusercontent.com/eqsvsall/eqsvsall/main/assets/banner.svg" width="100%" alt="eqsvsall banner" />
 
 <a href="https://github.com/eqsvsall"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=2600&pause=900&color=FF7A1A&center=true&vCenter=true&width=600&height=45&lines=halo%2C+saya+vsall;bikin+web+%26+aplikasi+android;dari+termux%2C+di+hp%2C+tanpa+laptop;design.+build.+ship." alt="typing intro" /></a>
 
@@ -83,13 +83,25 @@ ngoding sering dari hp pakai termux + acode, tanpa laptop
 
 <br>
 
+## kontribusi
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eqsvsall/eqsvsall/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eqsvsall/eqsvsall/output/snake.svg" />
+  <img src="https://raw.githubusercontent.com/eqsvsall/eqsvsall/output/snake.svg" width="100%" alt="snake eating contribution graph" />
+</picture>
+
+</div>
+
+<br>
+
 ## kontak
 
 ada ide kolaborasi atau mau nyapa aja? mampir ke [instagram](https://instagram.com/eqsvsall) atau [portfolio](https://vsallzportfolio.my.id)
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:1a1a1a,100:0d0d0d&height=100&section=footer" width="100%" alt="footer" />
 
 **eqsvsall** · keep building
 
