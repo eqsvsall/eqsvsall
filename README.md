@@ -2,9 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,35:1e1b4b,70:6d28d9,100:a78bfa&height=240&section=header&text=VSALL&fontSize=82&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=BUILDING%20DIGITAL%20EXPERIENCES&descAlignY=60&descSize=15" width="100%" alt="VSALL animated purple banner" />
 
-<a href="https://github.com/eqsvsall"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2600&pause=900&color=C4B5FD&center=true&vCenter=true&width=520&height=48&lines=Halo%2C+aku+VSALL;Fullstack+Web+%26+Android+Developer;Merancang.+Membangun.+Mengulang." alt="Animated VSALL introduction" /></a>
+<a href="https://github.com/eqsvsall"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2600&pause=900&color=C4B5FD&center=true&vCenter=true&width=520&height=48&lines=Hello%2C+I%27m+VSALL;Fullstack+Web+%26+Android+Developer;Design.+Build.+Iterate." alt="Animated VSALL introduction" /></a>
 
-Pengembang dari Indonesia 🇮🇩 yang suka mengubah ide jadi aplikasi yang **berguna, nyaman, dan punya karakter**.
+Developer from Indonesia building useful, thoughtful web and Android experiences.
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://vsallzportfolio.my.id)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/eqsvsall)
@@ -15,20 +15,20 @@ Pengembang dari Indonesia 🇮🇩 yang suka mengubah ide jadi aplikasi yang **b
 
 ---
 
-## ✦ Sedikit tentangku
+## About Me
 
 ```text
-📍 Indonesia
-💻 Web, Android, dan eksplorasi teknologi baru
-🎨 Suka UI yang detail, liquid glass, dan motion yang terasa natural
-📱 Kadang ngoding langsung dari HP dengan Acode + Termux
+Based in Indonesia
+Focused on web, Android, and exploring new technologies
+Interested in thoughtful interfaces, liquid glass, and natural motion
+Sometimes coding on mobile with Acode and Termux
 ```
 
-## ⚙️ Teknologi
+## Technologies
 
 <div align="center">
 
-**Bahasa pemrograman**  
+**Languages**  
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -41,7 +41,7 @@ Pengembang dari Indonesia 🇮🇩 yang suka mengubah ide jadi aplikasi yang **b
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
-**Framework & platform**  
+**Frameworks & Platforms**  
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-111827?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -49,7 +49,7 @@ Pengembang dari Indonesia 🇮🇩 yang suka mengubah ide jadi aplikasi yang **b
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-**Database & tools**  
+**Databases & Tools**  
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -57,24 +57,24 @@ Pengembang dari Indonesia 🇮🇩 yang suka mengubah ide jadi aplikasi yang **b
 
 </div>
 
-## 📈 Aktivitas GitHub
+## GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=eqsvsall&bg_color=0d1117&color=c4b5fd&line=8b5cf6&point=ffffff&area=true&hide_border=true&custom_title=VSALL%27s%20Contribution%20Graph" width="100%" alt="Grafik aktivitas dan kontribusi GitHub VSALL" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=eqsvsall&bg_color=0d1117&color=c4b5fd&line=8b5cf6&point=ffffff&area=true&hide_border=true&custom_title=VSALL%27s%20Contribution%20Graph" width="100%" alt="VSALL GitHub activity and contribution graph" />
 
-<img src="https://ghchart.rshah.org/8b5cf6/eqsvsall" width="92%" alt="Kalender kontribusi GitHub VSALL" />
+<img src="https://ghchart.rshah.org/8b5cf6/eqsvsall" width="92%" alt="VSALL GitHub contribution calendar" />
 
 </div>
 
-## 🤝 Mari terhubung
+## Get in Touch
 
-Punya ide seru atau ingin kolaborasi? Temukan aku di [Instagram](https://instagram.com/eqsvsall) atau mampir ke [portfolio](https://vsallzportfolio.my.id).
+For collaborations or just to say hello, find me on [Instagram](https://instagram.com/eqsvsall) or visit my [portfolio](https://vsallzportfolio.my.id).
 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:312e81,100:09090b&height=130&section=footer&animation=twinkling" width="100%" alt="Animated purple footer" />
 
-**VSALL** · terus bikin hal keren ✦
+**VSALL** | Keep building cool things
 
 </div>
