@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312e81,100:7c3aed&height=230&section=header&text=SALL&fontSize=68&fontColor=ffffff&animation=twinkling&fontAlignY=36" width="100%" alt="Animated purple wave banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312e81,100:7c3aed&height=230&section=header&text=SALL&fontSize=68&fontColor=ffffff&animation=twinkling&fontAlignY=36" width="100%" alt="Banner gelombang ungu animasi" />
 
 # Sall | Fullstack Web & Android Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=620&height=34&lines=Building+for+web+and+Android;Crafting+thoughtful+user+experiences;Exploring+motion+and+liquid+glass" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=620&height=34&lines=Membangun+aplikasi+web+dan+Android;Merancang+pengalaman+pengguna+yang+nyaman;Bereksperimen+dengan+motion+dan+liquid+glass" alt="Perkenalan teks animasi" />
 
 Pengembang dari Indonesia yang senang membuat aplikasi web dan Android, pemutar musik, antarmuka liquid glass, dan animasi yang terasa halus.
 
@@ -16,13 +16,13 @@ Pengembang dari Indonesia yang senang membuat aplikasi web dan Android, pemutar 
 
 ---
 
-## About
+## Tentang
 
-- Building web and Android apps that are clean, fast, and comfortable to use.
-- Exploring **liquid glass**, spring motion, and intuitive mobile navigation.
-- Often coding from a phone with **Acode** and **Termux**.
+- Membangun aplikasi web dan Android yang rapi, cepat, dan nyaman digunakan.
+- Senang mengeksplorasi **liquid glass**, gerak spring, dan navigasi mobile yang intuitif.
+- Sering ngoding langsung dari ponsel menggunakan **Acode** dan **Termux**.
 
-## Technologies
+## Teknologi
 
 <div align="center">
 
@@ -37,25 +37,25 @@ Pengembang dari Indonesia yang senang membuat aplikasi web dan Android, pemutar 
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2400&pause=700&color=7C3AED&center=true&vCenter=true&width=440&height=28&lines=DESIGN+WITH+INTENTION;BUILD+WITH+CARE;KEEP+EXPLORING" alt="Animated build loop" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2400&pause=700&color=7C3AED&center=true&vCenter=true&width=440&height=28&lines=DESAIN+DENGAN+TUJUAN;MEMBANGUN+DENGAN+TELITI;TERUS+JELAJAHI+IDE+BARU" alt="Animasi proses berkarya" />
 
 </div>
 
-## GitHub Activity
+## Aktivitas GitHub
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=eqsvsall&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=eqsvsall&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Grafik aktivitas kontribusi GitHub" />
 
 </div>
 
-## Contact
+## Kontak
 
-For collaboration or a chat, reach me through [Instagram](https://instagram.com/eqsvsall) or visit my [portfolio](https://vsallzportfolio.my.id).
+Untuk kolaborasi atau sekadar ngobrol, hubungi saya lewat [Instagram](https://instagram.com/eqsvsall) atau kunjungi [portfolio](https://vsallzportfolio.my.id).
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:312e81,100:111827&height=120&section=footer&animation=twinkling" width="100%" alt="Animated purple wave footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:312e81,100:111827&height=120&section=footer&animation=twinkling" width="100%" alt="Footer gelombang ungu animasi" />
 
 **Sall** · Web & Android Developer
 
