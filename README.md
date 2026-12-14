@@ -1,29 +1,28 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312e81,100:7c3aed&height=220&section=header&text=VSALL&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36" width="100%" alt="Animated purple wave header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312e81,100:7c3aed&height=230&section=header&text=SALL&fontSize=68&fontColor=ffffff&animation=twinkling&fontAlignY=36" width="100%" alt="Animated purple wave banner" />
 
-# Hai, aku Sall 👋
+# Sall | Fullstack Web & Android Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Fullstack+Web+%26+Android+Developer;Membangun+UI+yang+hidup+dengan+animasi;Ngoding+dari+HP+%E2%80%94+Acode+%2B+Termux" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=620&height=34&lines=Building+for+web+and+Android;Crafting+thoughtful+user+experiences;Exploring+motion+and+liquid+glass" alt="Animated introduction" />
 
-Pengembang **Web & Android** dari Indonesia 🇮🇩  
-Suka bikin pemutar musik, antarmuka liquid glass, dan animasi yang halus.
+Pengembang dari Indonesia yang senang membuat aplikasi web dan Android, pemutar musik, antarmuka liquid glass, dan animasi yang terasa halus.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-vsallzportfolio.my.id-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://vsallzportfolio.my.id)
-[![Instagram](https://img.shields.io/badge/Instagram-@eqsvsall-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/eqsvsall)
-[![TikTok](https://img.shields.io/badge/TikTok-@cryvfbornn-111827?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@cryvfbornn)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-vsallzportfolio.my.id-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://vsallzportfolio.my.id)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-@eqsvsall-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/eqsvsall)
+[![TikTok](https://img.shields.io/badge/TIKTOK-@cryvfbornn-111827?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@cryvfbornn)
 
 </div>
 
 ---
 
-## ✦ Tentangku
+## About
 
-- Membangun aplikasi web dan Android yang rapi, cepat, dan nyaman dipakai.
-- Suka eksplorasi **liquid glass**, gerak spring, dan navigasi mobile yang intuitif.
-- Sering ngoding langsung dari HP menggunakan **Acode** dan **Termux**.
+- Building web and Android apps that are clean, fast, and comfortable to use.
+- Exploring **liquid glass**, spring motion, and intuitive mobile navigation.
+- Often coding from a phone with **Acode** and **Termux**.
 
-## ⚡ Teknologi yang sering kupakai
+## Technologies
 
 <div align="center">
 
@@ -36,14 +35,28 @@ Suka bikin pemutar musik, antarmuka liquid glass, dan animasi yang halus.
 
 </div>
 
-## 💬 Kontak
+<div align="center">
 
-Mau kolaborasi atau sekadar ngobrol? Hubungi aku lewat [Instagram](https://instagram.com/eqsvsall) atau kunjungi [portfolio](https://vsallzportfolio.my.id).
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2400&pause=700&color=7C3AED&center=true&vCenter=true&width=440&height=28&lines=DESIGN+WITH+INTENTION;BUILD+WITH+CARE;KEEP+EXPLORING" alt="Animated build loop" />
+
+</div>
+
+## GitHub Activity
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:312e81,100:111827&height=110&section=footer" width="100%" alt="Purple wave footer" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=eqsvsall&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
 
-_Dibuat dengan ☕ oleh **Sall**_
+</div>
+
+## Contact
+
+For collaboration or a chat, reach me through [Instagram](https://instagram.com/eqsvsall) or visit my [portfolio](https://vsallzportfolio.my.id).
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:312e81,100:111827&height=120&section=footer&animation=twinkling" width="100%" alt="Animated purple wave footer" />
+
+**Sall** · Web & Android Developer
 
 </div>
