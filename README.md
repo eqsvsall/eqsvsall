@@ -40,7 +40,7 @@ sering ngoding langsung dari hp pakai termux, tanpa laptop
 </td>
 <td valign="top" width="50%">
 
-**framework & platform**
+**framework**
 
 <img src="https://skillicons.dev/icons?i=flutter,laravel,nextjs,react,tailwind,androidstudio,nodejs&theme=dark" />
 
