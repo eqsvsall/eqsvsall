@@ -20,9 +20,9 @@
 
 ```text
 based in indonesia
-fokus di web & android, kadang eksplor stack baru
-suka UI yang rapi, border tegas, dan motion yang halus
-ngoding sering dari hp pakai termux + acode, tanpa laptop
+fokus bikin web & aplikasi android
+suka UI yang rapi: border tegas, motion yang halus
+sering ngoding langsung dari hp pakai termux, tanpa laptop
 ```
 
 <br>
@@ -35,7 +35,7 @@ ngoding sering dari hp pakai termux + acode, tanpa laptop
 
 **bahasa**
 
-<img src="https://skillicons.dev/icons?i=java,js,ts,py,cpp,rust,go,php,swift,dart&theme=dark" />
+<img src="https://skillicons.dev/icons?i=kotlin,python,java,cpp,go,php&theme=dark" />
 
 </td>
 <td valign="top" width="50%">
@@ -58,7 +58,7 @@ ngoding sering dari hp pakai termux + acode, tanpa laptop
 
 **tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,androidstudio,termux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
 
 </td>
 </tr>
